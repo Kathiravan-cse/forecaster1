@@ -46,3 +46,4 @@ Kathiravan C
 Repository
 
 GitHub: https://github.com/Kathiravan-cse/forecaster
+live web : https://zippy-cassata-406cec.netlify.app/
